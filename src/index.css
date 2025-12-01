@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+    themes: emerald --default, night, retro, valentine, autumn, winter;
+}
+
+.dynamic-gradient {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 25% 35%, var(--color-primary) 0%, transparent 65%),
+    radial-gradient(circle at 75% 65%, var(--color-secondary) 0%, transparent 65%),
+    radial-gradient(circle at 50% 15%, var(--color-accent) 0%, transparent 70%);
+  animation: waveShift 20s ease-in-out infinite;
+  filter: blur(80px) saturate(130%);
+  opacity: 0.9;
+}
+
+@keyframes waveShift {
+  0% { transform: translate(0%, 0%) scale(1) rotate(0deg); }
+  40% { transform: translate(6%, -4%) scale(1.05) rotate(140deg); }
+  70% { transform: translate(-3%, 3%) scale(1.03) rotate(250deg); }
+  100% { transform: translate(0%, 0%) scale(1) rotate(360deg); }
+}
+
+
+
+

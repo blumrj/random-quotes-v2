@@ -5,7 +5,7 @@ This project fetches quotes from a public API and displays them with a dynamic U
 
 The app supports both real API requests and local mocking using **MSW**, making it easy to test and develop without relying on external services.
 
-Deployed live on **Netlify**: [Comfy Store Live](https://marijas-random-quote-generator.netlify.app/)  
+Deployed live on **Netlify**: [Random Quote Generator](https://marijas-random-quote-generator.netlify.app/)  
 
 ---
 

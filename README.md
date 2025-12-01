@@ -31,7 +31,7 @@ Deployed live on **Netlify**: [Comfy Store Live](https://marijas-random-quote-ge
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 1. Clone the repo:
 ```bash
@@ -50,9 +50,9 @@ Deployed live on **Netlify**: [Comfy Store Live](https://marijas-random-quote-ge
 
 This app was built to practice:
 
--Typing components and hooks in TypeScript
--API requests and state management with React hooks
--Organizing utility functions and hooks cleanly
--TailwindCSS + DaisyUI design techniques
--Setting up preview mocking with MSW
--Deploying Vite + React apps on Netlify with environment variables
+- Typing components and hooks in TypeScript
+- API requests and state management with React hooks
+- Organizing utility functions and hooks cleanly
+- TailwindCSS + DaisyUI design techniques
+- Setting up preview mocking with MSW
+- Deploying Vite + React apps on Netlify with environment variables
